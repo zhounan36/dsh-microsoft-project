@@ -1,0 +1,17 @@
+dsh-microsoft-project
+=====================
+
+本插件（MIT）在读取 .mpp 时使用 MPXJ 的 GraalVM 原生二进制构建，通过 npm 包
+@byteink/mppjs / @byteink/mppjs-win32-x64 分发，以子进程方式调用（不链接、不修改）。
+
+  - MPXJ: https://www.mpxj.org/ · LGPL-2.1-or-later · 版权归 MPXJ contributors
+  - @byteink/mppjs（TypeScript 包装）: MIT
+  - @byteink/mppjs-<platform>（含 MPXJ 的转换器二进制）: LGPL-2.1-or-later，
+    各平台包内附 LICENSE 与 NOTICE
+
+其他依赖：
+  - fast-xml-parser (MIT)
+  - yaml (ISC)
+  - fflate (MIT)
+
+本插件自身代码为 MIT 许可。仓库内 samples/Sample.mpp 由本插件脚本生成，仅作演示与测试。

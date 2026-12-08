@@ -1,0 +1,11 @@
+# 依赖（装插件时 npm install 生成，不入库）
+node_modules/
+package-lock.json
+
+# 插件的本地备份与临时目录
+.dsh-msproject/
+scratch/
+
+# 编辑器
+.vscode/
+*.log

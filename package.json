@@ -1,0 +1,55 @@
+{
+  "name": "dsh-microsoft-project",
+  "version": "0.1.0",
+  "description": "DSH 插件：用 MPXJ 解析库读取 Microsoft Project 计划（.mpp → 结构化 JSON），再通过 COM / Interop 把进度、任务、依赖、资源回写进 Project",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "scripts",
+    "templates",
+    "locale",
+    "docs",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "NOTICE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "os": [
+    "win32"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek-harness",
+    "microsoft-project",
+    "mpp",
+    "msproject",
+    "mpxj",
+    "mspdi",
+    "com-interop",
+    "gantt"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@byteink/mppjs": "^0.1.11",
+    "fast-xml-parser": "^5.2.3",
+    "fflate": "^0.8.2",
+    "yaml": "^2.8.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

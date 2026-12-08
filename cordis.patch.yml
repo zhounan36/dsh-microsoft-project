@@ -1,0 +1,6 @@
+# dsh bundle layer：只挂载宿主侧工具 + skill（无 UI）。
+# 安装：plugin_manager install_bundle（target 指向本目录），或 Plugins > Add plugin 选本目录。
+- insert:
+    - id: msproject
+      name: dsh-microsoft-project
+      config: {}

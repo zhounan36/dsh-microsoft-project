@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Microsoft Project 计划读写",
+    "description": "用 MPXJ 解析器读取 Microsoft Project 计划（.mpp → 任务树 / 资源 / 依赖，不需要装 Project），再通过 Project COM/Interop 把进度、任务、依赖、资源回写进 Project。支持 Markdown 表格 / CSV / Excel / YAML 计划文档导入：先预演看匹配结果，确认后再写入，写入前自动备份。",
+    "detail": "docs/DETAIL.md"
+  }
+}

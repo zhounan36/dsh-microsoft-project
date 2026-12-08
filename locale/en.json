@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Microsoft Project plans",
+    "description": "Reads Microsoft Project plans (.mpp) with the MPXJ parser into a task tree, resources, and dependencies without needing Project installed, then writes progress, tasks, links, and resources back through Project COM/Interop. Imports Markdown tables, CSV, Excel, or YAML plan documents: dry-run first, apply after confirmation, with automatic backups.",
+    "detail": "docs/DETAIL.md"
+  }
+}
